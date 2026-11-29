@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-11-28 23:52 UTC
+最終実行: 2026-11-29 07:45 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -47,7 +47,7 @@
 | RS-Sync | warn | 個人情報の可能性(目視確認): src/mail.rs(email), src/provider.rs(email), src/sync_engine.rs(email), static/index.html(email/jp_phone), tests/sync_integration.rs(email) |
 | RS-TypeScript | ok | 同期完了 |
 | RUNO | ok | 同期完了 |
-| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), PORTING.md(email) |
+| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), PORTING.md(email), README.md(email) |
 | Reaxt | ok | 同期完了 |
 | Rust-JSON | ok | 同期完了 |
 | TypeScript | ok | 同期完了 |

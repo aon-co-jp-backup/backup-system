@@ -1,15 +1,16 @@
 # 同期状況
 
-最終実行: 2026-12-01 06:02 UTC
+最終実行: 2026-12-02 03:08 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
 | 2FastAPI | blocked | gitleaks検出 1件(要確認・失効) |
 | 2FastAPI-VSC | ok | 同期完了 |
-| 2MFastAPI | ok | 同期完了 |
-| 2MFastAPI | warn | 個人情報の可能性(目視確認): tests/test_laravel.py(email) |
+| 2MFastAPI | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | 2Poem | ok | 同期完了 |
 | 2Poem | warn | 個人情報の可能性(目視確認): tests/test_convert.py(email) |
+| 2RFastAPI | ok | 同期完了 |
+| 2RFastAPI | warn | 個人情報の可能性(目視確認): tests/test_laravel.py(email) |
 | 2RPoRea | ok | 同期完了 |
 | 360-speaker | ok | 同期完了 |
 | COBOL_to | ok | 同期完了 |
@@ -18,12 +19,12 @@
 | JOB-SEARCH | ok | 同期完了 |
 | Java_to | ok | 同期完了 |
 | Java_to | warn | 個人情報の可能性(目視確認): tests/e2e/test_converted.py(email) |
-| MFastAPI | ok | 同期完了 |
 | MojoU | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | OnlineTimeRecorder | ok | 同期完了 |
 | OnlineTimeRecorder | warn | 個人情報の可能性(目視確認): app_test/migrations/0001_initial.py(jp_phone), app_test/models.py(jp_phone), polls/migrations/0001_initial.py(jp_phone), polls_before/forms.py(jp_phone) |
 | OnlineTimeRecorder2 | ok | 同期完了 |
 | RCsomo | ok | 同期完了 |
+| RFastAPI | ok | 同期完了 |
 | RFrontEnd | ok | 同期完了 |
 | RMojo | ok | 同期完了 |
 | RPoRea | ok | 同期完了 |

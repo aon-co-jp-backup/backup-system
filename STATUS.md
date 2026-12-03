@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-02 03:08 UTC
+最終実行: 2026-12-03 02:54 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -23,30 +23,36 @@
 | OnlineTimeRecorder | ok | 同期完了 |
 | OnlineTimeRecorder | warn | 個人情報の可能性(目視確認): app_test/migrations/0001_initial.py(jp_phone), app_test/models.py(jp_phone), polls/migrations/0001_initial.py(jp_phone), polls_before/forms.py(jp_phone) |
 | OnlineTimeRecorder2 | ok | 同期完了 |
+| RBootStrap | ok | 同期完了 |
+| RCSS | ok | 同期完了 |
 | RCsomo | ok | 同期完了 |
 | RFastAPI | ok | 同期完了 |
 | RFrontEnd | ok | 同期完了 |
+| RHTML | ok | 同期完了 |
+| RJavaScript | ok | 同期完了 |
 | RMojo | ok | 同期完了 |
+| RNode.js | ok | 同期完了 |
 | RPoRea | ok | 同期完了 |
 | RPoem | blocked | gitleaks検出 1件(要確認・失効) |
 | RS-Blog | ok | 同期完了 |
-| RS-BootStrap | ok | 同期完了 |
-| RS-CSS | ok | 同期完了 |
+| RS-BootStrap | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
+| RS-CSS | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-EC | ok | 同期完了 |
 | RS-Gitbucket | ok | 同期完了 |
 | RS-GraphQL | ok | 同期完了 |
 | RS-Guard | ok | 同期完了 |
-| RS-HTML | ok | 同期完了 |
+| RS-HTML | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-JSON | ok | 同期完了 |
-| RS-JavaScript | ok | 同期完了 |
-| RS-Node.js | ok | 同期完了 |
+| RS-JavaScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
+| RS-Node.js | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-Ops | ok | 同期完了 |
 | RS-React | ok | 同期完了 |
 | RS-Red | ok | 同期完了 |
 | RS-SmartTCP | ok | 同期完了 |
 | RS-Sync | ok | 同期完了 |
 | RS-Sync | warn | 個人情報の可能性(目視確認): src/mail.rs(email), src/provider.rs(email), src/sync_engine.rs(email), static/index.html(email/jp_phone), tests/sync_integration.rs(email) |
-| RS-TypeScript | ok | 同期完了 |
+| RS-TypeScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
+| RTypeScript | pending | 新規作成待ち(作成上限のため次回以降) |
 | RUNO | ok | 同期完了 |
 | RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), PORTING.md(email), README.md(email) |
 | Reaxt | ok | 同期完了 |

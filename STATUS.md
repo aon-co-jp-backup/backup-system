@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-03 02:54 UTC
+最終実行: 2026-12-04 04:41 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -52,7 +52,7 @@
 | RS-Sync | ok | 同期完了 |
 | RS-Sync | warn | 個人情報の可能性(目視確認): src/mail.rs(email), src/provider.rs(email), src/sync_engine.rs(email), static/index.html(email/jp_phone), tests/sync_integration.rs(email) |
 | RS-TypeScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
-| RTypeScript | pending | 新規作成待ち(作成上限のため次回以降) |
+| RTypeScript | ok | 同期完了 |
 | RUNO | ok | 同期完了 |
 | RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), PORTING.md(email), README.md(email) |
 | Reaxt | ok | 同期完了 |
@@ -175,7 +175,7 @@
 | pdf-r2l-win | ok | 同期完了 |
 | pinax | ok | 同期完了 |
 | pl2pl | ok | 同期完了 |
-| pl2pl | warn | 個人情報の可能性(目視確認): converters/cobol_to/PORTING.md(email), converters/java_to/tests/e2e/test_converted.py(email), src/blade.rs(email), src/stack.rs(email) |
+| pl2pl | warn | 個人情報の可能性(目視確認): converters/cobol_to/PORTING.md(email), converters/java_to/tests/e2e/test_converted.py(email), src/blade.rs(email) |
 | poem-runo | ok | 同期完了 |
 | poem-tauri-cosmo | ok | 同期完了 |
 | rcss3 | ok | 同期完了 |
@@ -207,6 +207,5 @@
 | vps-tidy | ok | 同期完了 |
 | warikan | ok | 同期完了 |
 | webeditor-sftp | ok | 同期完了 |
-| webeditor-sftp | warn | 個人情報の可能性(目視確認): vscode-extension/package-lock.json(email) |
 | whisper.cpp | blocked | gitleaks検出 4件(要確認・失効) |
 | world-lab | ok | 同期完了 |

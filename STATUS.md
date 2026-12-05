@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-05 08:07 UTC
+最終実行: 2026-12-05 18:17 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -30,6 +30,7 @@
 | RFrontEnd | ok | 同期完了 |
 | RHTML | ok | 同期完了 |
 | RJavaScript | ok | 同期完了 |
+| RKintone | ok | 同期完了 |
 | RMojo | ok | 同期完了 |
 | RNode.js | ok | 同期完了 |
 | RPoRea | ok | 同期完了 |

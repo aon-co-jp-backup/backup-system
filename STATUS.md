@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-06 00:20 UTC
+最終実行: 2026-12-06 07:58 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -56,7 +56,7 @@
 | RS-TypeScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RTypeScript | ok | 同期完了 |
 | RUNO | ok | 同期完了 |
-| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), PORTING.md(email), README.md(email) |
+| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), README.md(email) |
 | Reaxt | ok | 同期完了 |
 | Rust-JSON | ok | 同期完了 |
 | TypeScript | ok | 同期完了 |

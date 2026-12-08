@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-08 04:35 UTC
+最終実行: 2026-12-08 18:55 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -29,6 +29,7 @@
 | RFastAPI | ok | 同期完了 |
 | RFrontEnd | ok | 同期完了 |
 | RHTML | ok | 同期完了 |
+| RJSON | ok | 同期完了 |
 | RJavaScript | ok | 同期完了 |
 | RKintone | ok | 同期完了 |
 | RKintone | warn | 個人情報の可能性(目視確認): src/kintone.rs(email) |
@@ -44,7 +45,7 @@
 | RS-GraphQL | ok | 同期完了 |
 | RS-Guard | ok | 同期完了 |
 | RS-HTML | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
-| RS-JSON | ok | 同期完了 |
+| RS-JSON | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-JavaScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-Node.js | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-Ops | ok | 同期完了 |

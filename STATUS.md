@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-09 21:28 UTC
+最終実行: 2026-12-10 14:44 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -10,7 +10,7 @@
 | 2Poem | ok | 同期完了 |
 | 2Poem | warn | 個人情報の可能性(目視確認): tests/test_convert.py(email) |
 | 2RFastAPI | ok | 同期完了 |
-| 2RFastAPI | warn | 個人情報の可能性(目視確認): tests/test_laravel.py(email) |
+| 2RFastAPI | warn | 個人情報の可能性(目視確認): tests/test_django.py(email), tests/test_laravel.py(email) |
 | 2RPoRea | ok | 同期完了 |
 | 360-speaker | ok | 同期完了 |
 | COBOL_to | ok | 同期完了 |
@@ -34,6 +34,7 @@
 | RKintone | ok | 同期完了 |
 | RKintone | warn | 個人情報の可能性(目視確認): src/kintone.rs(email) |
 | RMojo | ok | 同期完了 |
+| RMojo | warn | 個人情報の可能性(目視確認): tools/py2mojo/test_py2mojo.py(email) |
 | RNode.js | ok | 同期完了 |
 | RPoRea | ok | 同期完了 |
 | RPoem | blocked | gitleaks検出 1件(要確認・失効) |
@@ -55,6 +56,7 @@
 | RS-Sync | ok | 同期完了 |
 | RS-Sync | warn | 個人情報の可能性(目視確認): src/mail.rs(email), src/provider.rs(email), src/sync_engine.rs(email), static/index.html(email/jp_phone), tests/sync_integration.rs(email) |
 | RS-TypeScript | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
+| RStd | blocked | gitleaks検出 1件(要確認・失効) |
 | RTypeScript | ok | 同期完了 |
 | RUNO | ok | 同期完了 |
 | RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), README.md(email) |

@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-14 19:46 UTC
+最終実行: 2026-12-15 15:43 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -27,8 +27,10 @@
 | RBootStrap | ok | 同期完了 |
 | RCSS | ok | 同期完了 |
 | RCsomo | ok | 同期完了 |
+| RFaRea | ok | 同期完了 |
 | RFastAPI | ok | 同期完了 |
 | RFrontEnd | ok | 同期完了 |
+| RGraphQL | ok | 同期完了 |
 | RHTML | ok | 同期完了 |
 | RJSON | ok | 同期完了 |
 | RJavaScript | ok | 同期完了 |
@@ -44,7 +46,7 @@
 | RS-CSS | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-EC | ok | 同期完了 |
 | RS-Gitbucket | ok | 同期完了 |
-| RS-GraphQL | ok | 同期完了 |
+| RS-GraphQL | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-Guard | ok | 同期完了 |
 | RS-HTML | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
 | RS-JSON | orphan | 元が公開でない/存在しない。ミラーを手動確認 |
@@ -122,6 +124,7 @@
 | open-av-amp | ok | 同期完了 |
 | open-backup | ok | 同期完了 |
 | open-bar | ok | 同期完了 |
+| open-calendar | ok | 同期完了 |
 | open-cg-cad | ok | 同期完了 |
 | open-cosmo | ok | 同期完了 |
 | open-cosmo | warn | 個人情報の可能性(目視確認): crates/open-runo-gateway/src/remote_subgraphs.rs(email) |

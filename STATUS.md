@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-15 15:43 UTC
+最終実行: 2026-12-16 08:49 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -62,7 +62,7 @@
 | RStd | blocked | gitleaks検出 22件(要確認・失効) |
 | RTypeScript | ok | 同期完了 |
 | RUNO | ok | 同期完了 |
-| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE.md(email), POLICY.md(email), README.md(email) |
+| RUNO | warn | 個人情報の可能性(目視確認): API-REST-REMAINING-20261106.md(email), CLAUDE-ARCHIVE.md(email), POLICY.md(email), README.md(email) |
 | Reaxt | ok | 同期完了 |
 | Rust-JSON | ok | 同期完了 |
 | TypeScript | ok | 同期完了 |

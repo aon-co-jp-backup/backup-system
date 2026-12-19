@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-19 00:46 UTC
+最終実行: 2026-12-19 09:35 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -38,6 +38,7 @@
 | RKintone | warn | 個人情報の可能性(目視確認): src/kintone.rs(email) |
 | RMojo | ok | 同期完了 |
 | RMojo | warn | 個人情報の可能性(目視確認): tools/py2mojo/test_py2mojo.py(email) |
+| RMojo-Memory | ok | 同期完了 |
 | RNode.js | ok | 同期完了 |
 | RPoRea | ok | 同期完了 |
 | RPoem | blocked | gitleaks検出 1件(要確認・失効) |

@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-20 19:30 UTC
+最終実行: 2026-12-21 00:37 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -188,7 +188,7 @@
 | pdf-r2l-win | ok | 同期完了 |
 | pinax | ok | 同期完了 |
 | pl2pl | ok | 同期完了 |
-| pl2pl | warn | 個人情報の可能性(目視確認): PORTING.md(email), README.japan.md(email), README.md(email), converters/cobol_to/PORTING.md(email), converters/java_to/tests/e2e/test_converted.py(email), src/blade.rs(email), src/db.rs(email) |
+| pl2pl | warn | 個人情報の可能性(目視確認): PORTING.md(email), README.japan.md(email), README.md(email), converters/cobol_to/PORTING.md(email), converters/java_to/tests/e2e/test_converted.py(email), src/blade.rs(email), src/db.rs(email), src/gi |
 | poem-runo | ok | 同期完了 |
 | poem-tauri-cosmo | ok | 同期完了 |
 | rcss3 | ok | 同期完了 |

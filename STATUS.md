@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-22 02:52 UTC
+最終実行: 2026-12-22 10:36 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -97,6 +97,7 @@
 | audiocafe-tokyo-rust | warn | 個人情報の可能性(目視確認): src/main.rs(email/jp_phone) |
 | backup-to-discord-by-github | ok | 同期完了 |
 | cnf-diamond-fiber-battery | ok | 同期完了 |
+| codex-env-observer | ok | 同期完了 |
 | dentaku | ok | 同期完了 |
 | dream-os | ok | 同期完了 |
 | dream-os | warn | 個人情報の可能性(目視確認): crates/dream-os-fonts/fonts/IPA-LICENSE.txt(email) |

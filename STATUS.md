@@ -1,6 +1,6 @@
 # 同期状況
 
-最終実行: 2026-12-25 01:37 UTC
+最終実行: 2026-12-25 11:04 UTC
 
 | リポジトリ | 状態 | 詳細 |
 |---|---|---|
@@ -135,6 +135,7 @@
 | open-cosmo | warn | 個人情報の可能性(目視確認): crates/open-runo-gateway/src/remote_subgraphs.rs(email) |
 | open-cpu | ok | 同期完了 |
 | open-cuda | ok | 同期完了 |
+| open-diag | ok | 同期完了 |
 | open-directx | ok | 同期完了 |
 | open-easy-web | ok | 同期完了 |
 | open-easy-web | warn | 個人情報の可能性(目視確認): CLAUDE.md(email/jp_phone), server/src/db_encryption.rs(email), server/src/users.rs(jp_phone) |
@@ -156,6 +157,7 @@
 | open-live-share | ok | 同期完了 |
 | open-media | ok | 同期完了 |
 | open-media | warn | 個人情報の可能性(目視確認): src-tauri/plugins/tauri-plugin-android-folder/android/.tauri/tauri-api/src/main/java/app/tauri/AppPlugin.kt(email) |
+| open-mining | ok | 同期完了 |
 | open-mirror | ok | 同期完了 |
 | open-mqa | ok | 同期完了 |
 | open-mqa-dsd | ok | 同期完了 |
